@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nepal-open-data"
+version = "0.1.0"
+description = "Portable catalogue schema and discovery tools for Nepal-related open data"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "ZERO AI Lab" }]
+license = { file = "LICENSE" }
+keywords = ["nepal", "open-data", "catalogue", "datasets", "metadata"]
+
+[project.scripts]
+nepal-open-data = "nepal_open_data.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

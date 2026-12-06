@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "catalogue_name": "Nepal Open Data",
+  "maintainer": "ZERO AI Lab",
+  "description": "A source-first index of datasets relevant to Nepal.",
+  "datasets": [
+    {
+      "id": "world-bank-gdp-current-usd-nepal",
+      "title": "GDP (current US$) - Nepal",
+      "description": "World Development Indicators series for Nepal's gross domestic product in current US dollars.",
+      "publisher": "World Bank",
+      "source_url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=NP",
+      "access_url": "https://api.worldbank.org/v2/country/NPL/indicator/NY.GDP.MKTP.CD?format=json",
+      "license": {
+        "name": "Creative Commons Attribution 4.0 International",
+        "id": "CC-BY-4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/",
+        "status": "publisher-stated",
+        "open": true,
+        "notes": "The World Bank indicator page displays CC BY-4.0. Check the source page and attribution requirements before reuse."
+      },
+      "topics": ["economy", "national-accounts"],
+      "geographic_coverage": ["Nepal"],
+      "temporal_coverage": {
+        "start": "1960",
+        "end": "2025"
+      },
+      "formats": ["JSON", "CSV", "XML", "XLSX"],
+      "last_verified": "2026-12-06",
+      "source_identifier": "NY.GDP.MKTP.CD",
+      "source_notes": "The indicator page attributes the underlying series to national statistical organizations, central banks, OECD and World Bank staff estimates."
+    }
+  ]
+}
