@@ -1,4 +1,19 @@
-# Nepal Open Data 🇳🇵
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ZEROAILAB/ZEROAILAB/main/zero-ai-lab.svg" alt="ZERO AI Lab" width="320"/>
+
+  <h1>Nepal Open Data</h1>
+  <p><strong>A portable dataset catalogue, validation engine and discovery CLI for data relevant to Nepal.</strong></p>
+  <p>
+    <a href="https://github.com/ZEROAILAB"><img src="https://img.shields.io/badge/ZERO%20AI%20LAB-RESEARCH-0E7490?style=for-the-badge" alt="ZERO AI Lab"/></a>
+    <img src="https://img.shields.io/badge/category-Open%20Data-334155?style=for-the-badge" alt="Open Data"/>
+    <img src="https://img.shields.io/badge/status-early%20development-64748B?style=for-the-badge" alt="early development"/>
+  </p>
+  <p><a href="https://github.com/ZEROAILAB">Organization</a> · <a href="https://github.com/ZEROAILAB/nepal-open-data">Repository</a></p>
+
+</div>
+
+---
 
 A portable dataset catalogue format, validation engine and discovery CLI for data relevant to Nepal.
 
