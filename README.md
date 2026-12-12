@@ -101,6 +101,8 @@ This project aims to interoperate with, not replace, existing resources such as:
 
 ## Important limitations
 
+See the [catalogue model note](docs/catalogue-model.md) for implemented validation rules, license-status semantics, and search behavior.
+
 - The catalogue is an index, not a mirror of source datasets.
 - The initial release contains one verified seed record.
 - No dataset is automatically downloaded or redistributed.
